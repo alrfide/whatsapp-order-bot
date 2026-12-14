@@ -1,0 +1,1 @@
+{"author":"Abdulaleem Al-Rofaid","description":"Arabic WhatsApp order bot for small stores: menu flow, cart, order summary, wa.me handoff. Zero dependencies.","license":"MIT","main":"src/bot.js","name":"whatsapp-order-bot","scripts":{"start":"node src/server.js","test":"node tests/bot.test.js"},"version":"1.0.0"}
