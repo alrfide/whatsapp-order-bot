@@ -1,3 +1,26 @@
+<!-- cover-section:start -->
+<p align="center"><img src="docs/cover.png" alt="بوت طلبات واتساب — WhatsApp Order Bot" width="100%"></p>
+
+## بوت طلبات واتساب — WhatsApp Order Bot
+
+بوت طلبات عربي للمتاجر الصغيرة عبر واتساب.
+
+### المشكلة
+طلبات يدوية فوضوية: أخطاء ونسيان ووقت ضائع في الرد على كل عميل.
+
+### الحل
+العميل يتصفح الأقسام والمنتجات بالأرقام، يبني سلة، ويصل الطلب كاملاً إلى واتساب المتجر.
+
+### أمثلة ومميزات
+- تصفح بالأرقام، سلة وإجمالي تلقائي، تأكيد طلب مرقّم، منطق محادثة مفصول عن وسيلة النقل (يصلح لواتساب Business API أو Twilio).
+
+**التقنيات:** Node.js بلا تبعيات.
+
+> Arabic WhatsApp order bot for small stores: customers browse by number, build a cart, and the complete order lands in the store's WhatsApp. Node.js, zero dependencies, transport-agnostic.
+
+---
+<!-- cover-section:end -->
+
 # بوت طلبات واتساب — WhatsApp Order Bot
 
 بوت طلبات عربي للمتاجر الصغيرة: العميل يتصفح الأقسام والمنتجات بالأرقام، يبني سلة،
